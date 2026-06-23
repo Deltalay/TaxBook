@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.log
+logs/
+node_modules/
+.env
+dist/
+build/
+.vscode/
+.idea/
+*.tmp
+*.swp
+target/
+*.rs.bk
